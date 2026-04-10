@@ -1,0 +1,57 @@
+/* Le fond de l'application */
+.fond-application {
+    -fx-background-color: #f0f2f5;
+    -fx-padding: 30px;
+    -fx-alignment: center;
+}
+
+/* Le texte du solde */
+.texte-solde {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a1a1a;
+}
+
+/* Le champ où on tape le montant */
+.champ-montant {
+    -fx-font-size: 16px;
+    -fx-padding: 10px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 8px;
+}
+
+/* Style général pour les boutons */
+.bouton-banque {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+/* Classes spécifiques pour les couleurs des boutons */
+.bouton-depot {
+    -fx-background-color: #28a745; /* Vert */
+}
+.bouton-depot:hover {
+    -fx-background-color: #218838;
+}
+
+.bouton-retrait {
+    -fx-background-color: #dc3545; /* Rouge */
+}
+.bouton-retrait:hover {
+    -fx-background-color: #c82333;
+}
+
+/* Classes pour les messages (succès ou erreur) */
+.message-erreur {
+    -fx-text-fill: #dc3545;
+    -fx-font-weight: bold;
+}
+.message-succes {
+    -fx-text-fill: #28a745;
+    -fx-font-weight: bold;
+}
