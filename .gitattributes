@@ -1,0 +1,6 @@
+# Force GitHub Linguist to count SQL files
+*.sql linguist-detectable=true
+*.sql linguist-language=SQL
+
+# Exclude PPM image data from language statistics
+*.ppm linguist-generated=true
