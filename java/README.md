@@ -1,21 +1,21 @@
-# Projets Java — Programmation Orientée Objet
+# Projets Java — POO
 
-Ensemble de projets Java réalisés en première année de BUT Informatique à l'IUT de Caen. Chaque projet met l'accent sur un concept POO différent.
+Six projets Java écrits en TP et TD, chacun centré sur un concept de programmation orientée objet.
 
 ## Les projets
 
-| Dossier | Concepts démontrés |
+| Dossier | Concepts |
 |---|---|
 | [`jeu-bataille-cartes`](jeu-bataille-cartes) | Héritage, énums, exceptions custom, collections |
-| [`supermarche-interfaces`](supermarche-interfaces) | Interfaces multiples (Pesable, Comptable), héritage, polymorphisme |
+| [`supermarche-interfaces`](supermarche-interfaces) | Interfaces multiples (Pesable, Comptable), polymorphisme |
 | [`reservation-salles`](reservation-salles) | Exceptions custom, énums, logique métier |
-| [`animaux-polymorphisme`](animaux-polymorphisme) | Hiérarchie de classes, interfaces, `instanceof`, downcasting |
+| [`animaux-polymorphisme`](animaux-polymorphisme) | Hiérarchie de classes, `instanceof`, downcasting |
 | [`gestion-courges`](gestion-courges) | Polymorphisme, collections, méthodes statiques |
-| [`app-bancaire-javafx`](app-bancaire-javafx) | JavaFX (GUI), gestion d'événements, CSS, exceptions |
+| [`app-bancaire-javafx`](app-bancaire-javafx) | JavaFX (GUI), événements, CSS, exceptions |
 
 ## Compilation
 
-Chaque projet est dans son propre dossier `src/`. Pour compiler l'un d'eux :
+Chaque projet a son propre dossier `src/`. Pour compiler :
 
 ```bash
 cd <nom-du-projet>/src
@@ -23,26 +23,11 @@ javac *.java
 java Main
 ```
 
-(ou `Ferme` pour `gestion-courges`)
+(Pour `gestion-courges`, la classe principale est `Ferme`.)
 
-Pour `app-bancaire-javafx`, utiliser Maven :
+L'app bancaire utilise Maven :
 
 ```bash
 cd app-bancaire-javafx
 mvn javafx:run
 ```
-
-## Concepts Java travaillés sur l'ensemble
-
-- Classes, héritage et polymorphisme
-- Interfaces et classes abstraites
-- Exceptions custom (extension de `Exception`)
-- Énumérations avec méthodes
-- Collections (`ArrayList`, `List`)
-- Encapsulation (getters/setters, visibilité)
-- JavaFX pour l'interface graphique
-- Tests avec JUnit (vu en TP)
-
-## Contexte
-
-Projets issus des TP et TD de l'UE de programmation Java en BUT Informatique 1A.

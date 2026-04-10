@@ -1,15 +1,17 @@
 # Structures et tri en C
 
-Programme C qui génère aléatoirement un tableau de personnes (nom, prénom, date de naissance) et les trie selon différents critères à l'aide d'un tri par sélection générique.
+TP qui génère un tableau de 20 personnes (nom, prénom, date de naissance) et les trie par différents critères avec un tri par sélection générique.
 
 ## Ce que fait le programme
 
-1. Génère 20 personnes avec des noms et prénoms pseudo-aléatoires et des dates de naissance entre 1950 et 2005
+1. Génère 20 personnes avec des noms pseudo-aléatoires et des dates de naissance entre 1950 et 2005
 2. Affiche le tableau généré
-3. Trie par nom (alphabétique, avec le prénom comme critère secondaire)
+3. Trie par nom (alphabétique, prénom en critère secondaire)
 4. Trie par date de naissance (chronologique)
 
-## Compilation et exécution
+Le tri est écrit une seule fois et prend un pointeur sur fonction en comparateur, ce qui évite de dupliquer la boucle de tri pour chaque critère.
+
+## Compilation
 
 ```bash
 gcc -Wall -Wextra -o tri tri_personnes.c
@@ -36,14 +38,3 @@ gcc -Wall -Wextra -o tri tri_personnes.c
   Sebo       Mita        09/01/1986
   ...
 ```
-
-## Concepts C démontrés
-
-- **Structures imbriquées** : `struct personne` contient un `struct date`
-- **Tri générique par pointeur sur fonction** : une seule fonction `tri_selection` qui accepte un comparateur en paramètre, permet de trier selon plusieurs critères sans dupliquer le code
-- **Génération pseudo-aléatoire** : noms par alternance de consonnes et voyelles, dates valides en tenant compte du nombre de jours par mois
-- **Utilisation de `strcmp`** pour la comparaison lexicographique
-
-## Contexte
-
-TP réalisé en première année de BUT Informatique à l'IUT de Caen.
