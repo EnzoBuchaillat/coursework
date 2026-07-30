@@ -36,7 +36,7 @@ Schéma relationnel d'un système de gestion d'enseignement (15 tables), jeu de 
 
 C'est un cahier de travail d'étudiant, pas un portfolio de produits finis. Certains projets servent juste à pratiquer un concept précis.
 
-Le C a été mon premier vrai langage de programmation, et les pointeurs ont mis un certain temps à rentrer. La plupart des projets en C ici sont liés à cette période d'apprentissage — je les garde en ligne pour voir d'où je suis parti.
+Le C a été mon premier vrai langage de programmation, et les pointeurs ont mis un certain temps à rentrer. La plupart des projets en C ici sont liés à cette période d'apprentissage, je les garde en ligne pour voir d'où je suis parti.
 
 ---
 
